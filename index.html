@@ -37,7 +37,7 @@
 </ul>
 
 <h2>Data kept on your device</h2>
-<p>The game stores your progress, purchased and earned items, sound settings and the character name you type. We don't send this save to our own servers. If backup is turned on for your device, Android may include it in your device's backup to your Google account.</p>
+<p>The game stores your progress, purchased and earned items, sound settings and the character name you type. The game also asks for your year of birth. It doesn't keep the year, only whether you are in the adult or under-18 group, and it stays on your device. We don't send any of this to our own servers. If backup is turned on for your device, Android may include it in your device's backup to your Google account.</p>
 <p>You don't need to use your real name for your character.</p>
 
 <h2>Data sent from your device</h2>
@@ -45,9 +45,9 @@
 <table>
   <thead><tr><th>Data</th><th>Why it is used</th><th>Who receives it</th></tr></thead>
   <tbody>
-    <tr><td>Advertising ID and other device or app identifiers</td><td>To show, measure and personalize ads, count rewards, run the services and prevent fraud</td><td>Unity and its advertising partners</td></tr>
+    <tr><td>Advertising ID (adult group only), user IDs and other device or app identifiers</td><td>To show, measure and personalize ads, count rewards, run the services and prevent fraud</td><td>Unity and its advertising partners</td></tr>
     <tr><td>IP address and approximate location worked out from it</td><td>To run the services, choose and measure ads, and prevent fraud</td><td>Unity and its advertising partners; Google</td></tr>
-    <tr><td>Device and app information, such as model, system version, language and diagnostics</td><td>To make ads and purchases work, find problems and produce statistics</td><td>Unity and its advertising partners; Google</td></tr>
+    <tr><td>Device and app information, such as model, system version, language, crash logs and diagnostics</td><td>To make ads and purchases work, find problems and produce statistics</td><td>Unity and its advertising partners; Google</td></tr>
     <tr><td>How you interact with ads, and app usage times</td><td>To show and measure ads, and prevent fraud</td><td>Unity and its advertising partners</td></tr>
     <tr><td>Purchase information, such as the item, price and transaction details</td><td>To deliver and restore purchases, report sales, and prevent fraud. Unity Ads may also use purchase history for advertising and statistics</td><td>Google and Unity. We can also see sales records</td></tr>
   </tbody>
@@ -56,7 +56,8 @@
 <p>The game doesn't ask for access to your precise location, contacts, photos, camera or microphone.</p>
 
 <h2>Ads</h2>
-<p>Ads are optional: they play when you choose to watch one for a reward. The game still contacts the ad service when it starts, so that an ad is ready, and this sends some of the data listed above even if you never watch one.</p>
+<p>Ads are optional: they play when you choose to watch one for a reward. If you are in the adult group, the game still contacts the ad service when it starts, so that an ad is ready, and this sends some of the data listed above even if you never watch one.</p>
+<p>If you are in the under-18 group, or haven't answered the age question yet, the game shows no ads, doesn't start the ad services and tells Unity's purchase service not to use your advertising ID. Because we only ask for the year, you count as under 18 if you turn 18 this year. The game asks once and keeps your group until you clear the game's storage or uninstall it. Purchases still work, and send the purchase and device data listed above.</p>
 <p>Ads are provided through <strong>Unity LevelPlay</strong> and <strong>Unity Ads</strong>, and through ironSource, also part of Unity, until that network closes on December 31, 2026. They may use your advertising ID to show ads based on your interests.</p>
 
 <h2>Purchases</h2>
